@@ -1,0 +1,131 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #e8eef5;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 30px;
+  color: #243b53;
+}
+
+.container {
+  background-color: white;
+  max-width: 550px;
+  margin: 30px auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px #cccccc;
+}
+
+h1 {
+  text-align: center;
+  color: #174ea6;
+}
+
+p {
+  text-align: center;
+  color: #52667a;
+  margin-bottom: 25px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 2px solid #cccccc;
+  border-radius: 6px;
+  font-size: 16px;
+  font-family: inherit;
+}
+
+input:first-of-type {
+  border-radius: 15px;
+}
+
+input:invalid,
+select:invalid,
+textarea:invalid {
+  border-color: red;
+}
+
+input:valid,
+select:valid,
+textarea:valid {
+  border-color: green;
+}
+
+input:focus,
+textarea:focus {
+  border-color: blue;
+  outline: none;
+}
+
+.radio-group {
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+legend {
+  font-weight: bold;
+}
+
+.radio-group input[type="radio"] {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  margin: 0 5px 0 0;
+  border: 2px solid #777777;
+  border-radius: 50%;
+  vertical-align: middle;
+  cursor: pointer;
+}
+
+.radio-group label {
+  display: inline-block;
+  margin-right: 15px;
+  cursor: pointer;
+}
+
+.radio-group input[type="radio"]:checked {
+  border-color: #174ea6;
+  background-color: #174ea6;
+  box-shadow: 0 0 5px #174ea6;
+}
+
+.radio-group input[type="radio"]:checked + label {
+  color: #174ea6;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  background-color: #174ea6;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #10377a;
+}
